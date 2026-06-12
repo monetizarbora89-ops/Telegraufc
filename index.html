@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+<title>Telegram</title>
+
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html, body {
+    height: 100%;
+    overflow: hidden;
+    background: #000;
+}
+
+body {
+    color: #fff;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 4vh 5vw; 
+}
+
+.container {
+    max-width: 500px;
+    margin: auto;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly; 
+    align-items: center;
+}
+
+h1 {
+    font-size: 7.5vw;
+    font-weight: 900;
+    color: #00ff66;
+    line-height: 1.2;
+    letter-spacing: 0.5px;
+}
+
+.subtitulo {
+    font-size: 4.5vw;
+    color: #fff;
+    margin-top: 1.5vh;
+    font-weight: bold;
+}
+
+.subtitulo span {
+    color: #00ff66;
+}
+
+.ufc {
+    border: 2px solid #155e2d;
+    border-radius: 18px;
+    padding: 2.5vh 4vw;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.ufc h2 {
+    color: #00ff66;
+    font-size: 5.5vw;
+    font-weight: 900;
+    margin-bottom: 2vh;
+}
+
+.ufc p {
+    font-size: 4.2vw;
+    font-weight: bold;
+    margin: 1.2vh 0;
+    color: #e0e0e0;
+}
+
+.grade {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5vh;
+}
+
+.item {
+    font-size: 4.5vw;
+    font-weight: bold;
+    color: #fff;
+}
+
+.dispositivos {
+    font-size: 4vw;
+    font-weight: 900;
+    line-height: 1.5;
+    color: #fff;
+    padding: 0 2vw;
+}
+
+.suporte {
+    font-size: 3.8vw;
+    color: #666;
+    font-weight: bold;
+}
+
+/* BOTÃO TELEGRAM */
+.telegram-fixed {
+    width: 100%;
+    padding: 0 2vw;
+}
+
+.botao {
+    display: block;
+    background: #0088cc;
+    color: #fff;
+    text-decoration: none;
+    font-size: 6vw;
+    font-weight: 900;
+    padding: 2.8vh 2vw;
+    border-radius: 18px;
+    text-align: center;
+    text-transform: uppercase;
+    box-shadow: 0 0 25px rgba(0, 136, 204, 0.6);
+    animation: pulsarBotao 1.2s infinite ease-in-out;
+}
+
+@keyframes pulsarBotao {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 20px rgba(0, 136, 204, 0.5);
+    }
+    50% {
+        transform: scale(1.04);
+        box-shadow: 0 0 35px rgba(0, 136, 204, 0.8);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 20px rgba(0, 136, 204, 0.5);
+    }
+}
+
+@media(min-width: 480px) {
+    h1 { font-size: 34px; }
+    .subtitulo { font-size: 20px; }
+    .ufc h2 { font-size: 24px; }
+    .ufc p { font-size: 18px; }
+    .item { font-size: 18px; }
+    .dispositivos { font-size: 16px; }
+    .suporte { font-size: 14px; }
+    .botao { font-size: 24px; padding: 22px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div>
+        <h1>FILMES • SÉRIES • TV AO VIVO</h1>
+        <p class="subtitulo">Mais de <span>22.000 filmes</span>, <span>5.000 séries</span> e <span>2.000 canais ao vivo</span></p>
+    </div>
+
+    <div class="ufc">
+        <h2>🥊 UFC AO VIVO </h2>
+        <p>✔ Card Preliminar + Principal</p>
+        <p>✔ UFC Fight Night</p>
+        <p>✔ Eventos especiais inclusos (CASA BRANCA)</p>
+        <p>✔ Sem travamentos</p>
+    </div>
+
+    <div class="grade">
+        <div class="item">⚽ Futebol ao vivo</div>
+        <div class="item">📺 Novelas atualizadas</div>
+        <div class="item">🎬 Lançamentos e clássicos</div>
+        <div class="item">📡 Canais fechados</div>
+    </div>
+
+    <div class="dispositivos">
+        ✔ Smart TV • ✔ Roku TV • ✔ Android TV • ✔ TV Box <br>
+        • ✔ Android • ✔ iPhone • ✔ PC
+    </div>
+
+    <div class="suporte">
+        Suporte rápido e confiável
+    </div>
+
+    <div class="telegram-fixed">
+        <a class="botao" 
+           href="https://t.me/Cineatmos_suporte" 
+           target="_blank">
+            FALAR COMIGO AQUI 
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
